@@ -1,0 +1,2 @@
+# HackFiniX
+Human-AI Collaboration.
